@@ -1,4 +1,7 @@
 var userName = prompt("What do I call you?");
+if (!userName) {
+    userName = "";
+}
 
 document.querySelector("h1").textContent = "Hello " + userName + ", I am Danick";
 

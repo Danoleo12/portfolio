@@ -1,11 +1,3 @@
-var userName = prompt("What do I call you?");
-if (userName) {
-    document.querySelector("h1").textContent = "Hello " + userName + ", I am Danick";
-}
-
-
-
-
 document.getElementById("year").textContent = new Date().getFullYear();
 
 document.querySelectorAll('.card').forEach(card => {
